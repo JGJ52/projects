@@ -3,7 +3,7 @@
     "name": "Capey",
     "url": "https://capey.app",
     "description": "Have a custom cape which others who use this mod can see too",
-    "image": "blank.png"
+    "image": "blank.svg"
   },
   {
     "name": "RankedTagger",
@@ -21,6 +21,6 @@
     "name": "ScreenAPI",
     "url": "https://modrinth.com/mod/screenapi",
     "description": "Makes screen making easier for mod developers",
-    "image": "blank.png"
+    "image": "blank.svg"
   }
 ]
