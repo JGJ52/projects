@@ -1,22 +1,24 @@
-{
-    name: "Capey",
-    url: "https://capey.app",
-    description: "Have a custom cape which others who use this mod can see too"
-},
-{
-    name: "RankedTagger",
-    url: "https://modrinth.com/mod/rankedtagger",
-    description: "A mod that lets you see your tier on Ranked.hu in-game",
-    image: "ranked.png"
-},
-{
-    name: "BlockStop",
-    url: "https://modrinth.com/mod/blockstop",
-    description: "Stops you from breaking blocks you don't want to break",
-    image: "blockstop.png"
-},
-{
-    name: "ScreenAPI",
-    url: "https://modrinth.com/mod/screenapi",
-    description: "Makes screen making easier for mod developers"
-}
+[
+  {
+    "name": "Capey",
+    "url": "https://capey.app",
+    "description": "Have a custom cape which others who use this mod can see too"
+  },
+  {
+    "name": "RankedTagger",
+    "url": "https://modrinth.com/mod/rankedtagger",
+    "description": "A mod that lets you see your tier on Ranked.hu in-game",
+    "image": "ranked.png"
+  },
+  {
+    "name": "BlockStop",
+    "url": "https://modrinth.com/mod/blockstop",
+    "description": "Stops you from breaking blocks you don't want to break",
+    "image": "blockstop.png"
+  },
+  {
+    "name": "ScreenAPI",
+    "url": "https://modrinth.com/mod/screenapi",
+    "description": "Makes screen making easier for mod developers"
+  }
+]
